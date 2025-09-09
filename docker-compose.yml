@@ -1,0 +1,13 @@
+services:
+  db:
+    image: postgres:14
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: virtuallatinos
+    ports:
+      - "5432:5432"
+    volumes:
+      - vl_data:/var/lib/postgresql/data
+volumes:
+  vl_data:
